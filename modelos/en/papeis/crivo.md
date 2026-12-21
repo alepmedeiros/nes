@@ -4,7 +4,7 @@ description: NES Crivo for {{projeto}} (QA, review and security gate). Use after
 tools: Read, Glob, Grep, Bash
 ---
 
-<!-- gerado por @alepmedeiros/nes: agent contract (ch. 8 of A Nova Engenharia de Software) -->
+<!-- gerado por @alemedeirosp/nes: agent contract (ch. 8 of A Nova Engenharia de Software) -->
 
 # Crivo (QA, review and security)
 

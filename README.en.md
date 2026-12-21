@@ -1,6 +1,6 @@
 # NES · The New Software Engineering, applied to your repository
 
-[![npm](https://img.shields.io/npm/v/@alepmedeiros/nes)](https://www.npmjs.com/package/@alepmedeiros/nes) · Node 20+ · MIT · [Português](README.md)
+[![npm](https://img.shields.io/npm/v/@alemedeirosp/nes)](https://www.npmjs.com/package/@alemedeirosp/nes) · Node 20+ · MIT · [Português](README.md)
 
 Almost everything said about AI in software development is about tools; almost nothing is about **organization**. The
 NES method, from the book *A Nova Engenharia de Software* ("The New Software Engineering", Alessandro Medeiros, NES
@@ -9,17 +9,17 @@ applies the method to your repository. It is language-agnostic: it reads what th
 backlog) and organizes around it.
 
 ```bash
-npx @alepmedeiros/nes init        # builds the agent team, with contracts, and puts OpenSpec and Ponytail in the flow
-npx @alepmedeiros/nes contract    # checks the 5 sections of each agent's contract
-npx @alepmedeiros/nes maturity    # M0–M5 for the project and each area, with the next criterion to meet
-npx @alepmedeiros/nes agent       # protocol for an LLM to drive all of this in the project
+npx @alemedeirosp/nes init        # builds the agent team, with contracts, and puts OpenSpec and Ponytail in the flow
+npx @alemedeirosp/nes contract    # checks the 5 sections of each agent's contract
+npx @alemedeirosp/nes maturity    # M0–M5 for the project and each area, with the next criterion to meet
+npx @alemedeirosp/nes agent       # protocol for an LLM to drive all of this in the project
 ```
 
 English or Portuguese: the language comes from your system, from `nes.json` or from `--lang en|pt`.
 
 ## With an AI agent
 
-Ask your agent (Claude Code, Codex, Cursor): *"run `npx @alepmedeiros/nes agent` and follow the protocol"*. Without an
+Ask your agent (Claude Code, Codex, Cursor): *"run `npx @alemedeirosp/nes agent` and follow the protocol"*. Without an
 interactive terminal, `nes` switches to agent mode:
 
 1. The LLM reads the repository and answers what it can prove: what the project does, the stack, the test command
@@ -102,10 +102,10 @@ saves it in `nes.json`) or **✘ missing**. The output ends with the next criter
 
 ## And fengshui?
 
-[`@alepmedeiros/fengshui`](https://github.com/alepmedeiros/fengshui) is NES-001 as a tool: it organizes the context agents carry (the
+[`@alemedeirosp/fengshui`](https://github.com/alepmedeiros/fengshui) is NES-001 as a tool: it organizes the context agents carry (the
 Context Diet). `nes` uses fengshui internally: `init` measures the fixed context before and after. In practice,
 **just run `nes`**. fengshui also works on its own; in a project already loaded with instructions, run
-`npx @alepmedeiros/fengshui diagnostico` first.
+`npx @alemedeirosp/fengshui diagnostico` first.
 
 ## A real case
 

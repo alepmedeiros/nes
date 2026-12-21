@@ -4,7 +4,7 @@ description: NES Maestro for {{projeto}}. Use first for every new request; break
 tools: Read, Glob, Grep, Agent
 ---
 
-<!-- gerado por @alepmedeiros/nes: agent contract (ch. 8 of A Nova Engenharia de Software) -->
+<!-- gerado por @alemedeirosp/nes: agent contract (ch. 8 of A Nova Engenharia de Software) -->
 
 # Maestro (orchestrator)
 

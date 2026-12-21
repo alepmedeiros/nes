@@ -3,8 +3,8 @@
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { medirProjeto, estimarTokens } from '@alepmedeiros/fengshui/src/medir.js';
-import { resumo } from '@alepmedeiros/fengshui/src/relatorio.js';
+import { medirProjeto, estimarTokens } from '@alemedeirosp/fengshui/src/medir.js';
+import { resumo } from '@alemedeirosp/fengshui/src/relatorio.js';
 import { lerAgentes } from './agentes.js';
 import { lerConfigNes, gravarConfigNes, ARQUIVO_CONFIG } from './config.js';
 import { papeisDoNivel, adotar, nomePapel, NIVEIS_ALVO } from './papeis.js';

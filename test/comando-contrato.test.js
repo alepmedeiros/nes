@@ -15,16 +15,17 @@ test('lerAgentes: sem pasta, e com agentes (gerado ou não)', () => {
   assert.deepEqual(ag.map((a) => [a.nome, a.gerado, a.arquivo]), [['b', true, '.claude/agents/b.md'], ['fiscal', false, '.claude/agents/fiscal.md']]);
 });
 
-test('lerAgentes: reconhece a marca nova (@alepmedeiros/nes) e as antigas (@alemedeiros/nes, @i9up/nes) como gerado', () => {
+test('lerAgentes: reconhece a marca nova (@alemedeirosp/nes) e as antigas (@alepmedeiros, @alemedeiros, @i9up) como gerado', () => {
   const raiz = projeto({
-    '.claude/agents/nova.md': '<!-- gerado por @alepmedeiros/nes -->\n# nova',
+    '.claude/agents/nova.md': '<!-- gerado por @alemedeirosp/nes -->\n# nova',
+    '.claude/agents/antiga-alepmedeiros.md': '<!-- gerado por @alepmedeiros/nes -->\n# antiga-alepmedeiros',
     '.claude/agents/antiga-alemedeiros.md': '<!-- gerado por @alemedeiros/nes -->\n# antiga-alemedeiros',
     '.claude/agents/antiga-i9up.md': '<!-- gerado por @i9up/nes -->\n# antiga-i9up',
     '.claude/agents/outro.md': '<!-- feito à mão -->\n# outro',
   });
   assert.deepEqual(
     lerAgentes(raiz).map((a) => [a.nome, a.gerado]),
-    [['antiga-alemedeiros', true], ['antiga-i9up', true], ['nova', true], ['outro', false]],
+    [['antiga-alemedeiros', true], ['antiga-alepmedeiros', true], ['antiga-i9up', true], ['nova', true], ['outro', false]],
   );
 });
 
