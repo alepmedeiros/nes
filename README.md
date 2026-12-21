@@ -1,6 +1,6 @@
 # NES · A Nova Engenharia de Software, aplicada ao repositório
 
-[![npm](https://img.shields.io/npm/v/@alemedeiros/nes)](https://www.npmjs.com/package/@alemedeiros/nes) · Node 20+ · MIT · [English](README.en.md)
+[![npm](https://img.shields.io/npm/v/@alepmedeiros/nes)](https://www.npmjs.com/package/@alepmedeiros/nes) · Node 20+ · MIT · [English](README.en.md)
 
 Quase todo o discurso sobre IA no desenvolvimento fala de ferramentas; quase nada fala de **organização**. O método
 NES, do livro *A Nova Engenharia de Software* (Alessandro Medeiros, Coleção NES, Vol. 1), organiza pessoas, agentes
@@ -8,10 +8,10 @@ especializados e conhecimento num sistema coordenado. Esta biblioteca aplica o m
 depende de linguagem: lê o que o projeto já tem (stack, agentes, backlog) e se organiza a partir disso.
 
 ```bash
-npx @alemedeiros/nes init          # monta o time de agentes, com contrato, e põe OpenSpec e Ponytail no fluxo
-npx @alemedeiros/nes contrato      # confere as 5 seções do contrato de cada agente
-npx @alemedeiros/nes maturidade    # M0–M5 do projeto e de cada área, com o próximo critério a cumprir
-npx @alemedeiros/nes agente        # protocolo para uma LLM conduzir tudo isso no projeto
+npx @alepmedeiros/nes init          # monta o time de agentes, com contrato, e põe OpenSpec e Ponytail no fluxo
+npx @alepmedeiros/nes contrato      # confere as 5 seções do contrato de cada agente
+npx @alepmedeiros/nes maturidade    # M0–M5 do projeto e de cada área, com o próximo critério a cumprir
+npx @alepmedeiros/nes agente        # protocolo para uma LLM conduzir tudo isso no projeto
 ```
 
 Português ou inglês: o idioma vem do sistema, do `nes.json` ou de `--idioma pt|en`. Os comandos também aceitam os
@@ -19,7 +19,7 @@ nomes em inglês (`nes contract`, `nes maturity`, `--apply`).
 
 ## Com um agente de IA
 
-Peça ao seu agente (Claude Code, Codex, Cursor): *"rode `npx @alemedeiros/nes agente` e siga o protocolo"*. Sem terminal
+Peça ao seu agente (Claude Code, Codex, Cursor): *"rode `npx @alepmedeiros/nes agente` e siga o protocolo"*. Sem terminal
 interativo, a `nes` entra no modo agente:
 
 1. A LLM lê o repositório e responde o que ele prova: o que o projeto faz, a stack, o comando de teste de cada pasta.
@@ -103,10 +103,10 @@ repositório, **◐ declarado** pela equipe (a `nes` pergunta só o que o reposi
 
 ## E o fengshui?
 
-O [`@alemedeiros/fengshui`](https://github.com/alepmedeiros/fengshui) é o NES-001 em forma de ferramenta: organiza o contexto que os
+O [`@alepmedeiros/fengshui`](https://github.com/alepmedeiros/fengshui) é o NES-001 em forma de ferramenta: organiza o contexto que os
 agentes carregam (a Dieta de Contexto). A `nes` usa o fengshui por dentro: o `init` mede o contexto fixo antes e
 depois. Na prática, **rode só a `nes`**. O fengshui também funciona sozinho, sem a `nes`; num projeto já carregado de
-instruções, vale passar antes pelo `npx @alemedeiros/fengshui diagnostico`.
+instruções, vale passar antes pelo `npx @alepmedeiros/fengshui diagnostico`.
 
 ## Caso real
 

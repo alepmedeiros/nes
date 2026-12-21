@@ -2,7 +2,7 @@
 // (verificado) do que só a equipe sabe (declarado). Partes do projeto podem estar em níveis diferentes.
 import fs from 'node:fs';
 import path from 'node:path';
-import { encontrarApps, lerConfig } from '@alemedeiros/fengshui/src/medir.js';
+import { encontrarApps, lerConfig } from '@alepmedeiros/fengshui/src/medir.js';
 import { completo } from './contrato.js';
 import { PAPEIS, casaComPapel } from './papeis.js';
 import { ARQUIVOS_DOCS } from './modelo.js';

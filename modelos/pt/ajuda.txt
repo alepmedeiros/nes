@@ -1,6 +1,6 @@
 NES · A Nova Engenharia de Software aplicada ao repositório
 
-Uso: nes <comando> [opções]   (ou: npx @alemedeiros/nes <comando>)
+Uso: nes <comando> [opções]   (ou: npx @alepmedeiros/nes <comando>)
 
   init                        monta o time NES: 4 perguntas, adota os agentes que já existem, põe OpenSpec e
                               Ponytail no fluxo e configura o gate do Crivo. Mostra o plano; nunca sobrescreve.

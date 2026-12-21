@@ -4,7 +4,7 @@ description: NES Cronista for {{projeto}}. Use when closing an approved delivery
 tools: Read, Glob, Grep, Edit, Write
 ---
 
-<!-- gerado por @alemedeiros/nes: agent contract (ch. 8 of A Nova Engenharia de Software) -->
+<!-- gerado por @alepmedeiros/nes: agent contract (ch. 8 of A Nova Engenharia de Software) -->
 
 # Cronista (Cognitive Capital and observability)
 

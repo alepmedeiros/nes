@@ -4,7 +4,7 @@ description: Maestro NES de {{projeto}}. Use primeiro em toda demanda nova; deco
 tools: Read, Glob, Grep, Agent
 ---
 
-<!-- gerado por @alemedeiros/nes: contrato de agente (cap. 8 de A Nova Engenharia de Software) -->
+<!-- gerado por @alepmedeiros/nes: contrato de agente (cap. 8 de A Nova Engenharia de Software) -->
 
 # Maestro (orquestrador)
 

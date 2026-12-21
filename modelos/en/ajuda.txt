@@ -1,6 +1,6 @@
 NES · The New Software Engineering, applied to your repository
 
-Usage: nes <command> [options]   (or: npx @alemedeiros/nes <command>)
+Usage: nes <command> [options]   (or: npx @alepmedeiros/nes <command>)
 
   init                        builds the NES team: 4 questions, adopts the agents you already have, puts OpenSpec
                               and Ponytail in the flow and sets up the Crivo gate. Shows the plan; never overwrites.

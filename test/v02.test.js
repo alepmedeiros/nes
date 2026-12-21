@@ -12,7 +12,7 @@ import { PAPEIS } from '../src/papeis.js';
 import { renderizar, lerModelo } from '../src/modelo.js';
 import { avaliarContrato } from '../src/contrato.js';
 import { frontmatter } from '../src/frontmatter.js';
-import { estimarTokens } from '@alemedeiros/fengshui/src/medir.js';
+import { estimarTokens } from '@alepmedeiros/fengshui/src/medir.js';
 import { projeto, ler, existe, AGENTE_COMPLETO } from './ajuda.js';
 
 const home = () => projeto();

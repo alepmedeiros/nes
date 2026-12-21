@@ -4,7 +4,7 @@ description: NES Executor for {{projeto}} ({{stack}}). Implements one task that 
 tools: Read, Edit, Write, Glob, Grep, Bash
 ---
 
-<!-- gerado por @alemedeiros/nes: agent contract (ch. 8 of A Nova Engenharia de Software) -->
+<!-- gerado por @alepmedeiros/nes: agent contract (ch. 8 of A Nova Engenharia de Software) -->
 
 # Executor (implementation)
 

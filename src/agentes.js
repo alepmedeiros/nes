@@ -3,9 +3,9 @@ import path from 'node:path';
 import { frontmatter } from './frontmatter.js';
 import { avaliarContrato } from './contrato.js';
 
-export const MARCA_GERADO = 'gerado por @alemedeiros/nes';
-// Versões antigas (@i9up/nes) também gravavam esta marca: sem ela, um agente gerado seria tratado como "adotado".
-const MARCAS_ANTIGAS = ['gerado por @i9up/nes'];
+export const MARCA_GERADO = 'gerado por @alepmedeiros/nes';
+// Versões antigas (@alemedeiros/nes, @i9up/nes) também gravavam marcas próprias: sem elas, um agente gerado seria tratado como "adotado".
+const MARCAS_ANTIGAS = ['gerado por @alemedeiros/nes', 'gerado por @i9up/nes'];
 
 /** Agentes do Claude Code em .claude/agents/*.md, já com a avaliação do contrato. */
 export function lerAgentes(raiz) {
