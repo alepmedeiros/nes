@@ -14,5 +14,5 @@ Golden rule (NES-002): what the repository cannot prove, you do not make up. Ask
    Repeat until 5/5.
 7. Run `npx @alemedeiros/nes maturity --no-questions`. For each pending question, ask the human and record it with
    `--declare key="evidence"`. Never declare without their answer.
-8. Check the fixed context with `npx @i9up/fengshui diagnostico` and present the result: level, what changed and the
+8. Check the fixed context with `npx @alemedeiros/fengshui diagnostico` and present the result: level, what changed and the
    next criterion.

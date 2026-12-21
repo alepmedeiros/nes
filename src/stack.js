@@ -1,7 +1,7 @@
 // Stack de cada pasta (raiz e apps) e o comando de teste que o Crivo roda. Delphi não tem runner padrão: o usuário confirma.
 import fs from 'node:fs';
 import path from 'node:path';
-import { encontrarApps, lerConfig } from '@i9up/fengshui/src/medir.js';
+import { encontrarApps, lerConfig } from '@alemedeiros/fengshui/src/medir.js';
 
 const SEM_TESTE = /no test specified/;
 

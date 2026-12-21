@@ -4,7 +4,7 @@ import { PAPEIS, papeisDoNivel, adotar } from '../src/papeis.js';
 import { renderizar, lerModelo } from '../src/modelo.js';
 import { avaliarContrato } from '../src/contrato.js';
 import { frontmatter } from '../src/frontmatter.js';
-import { estimarTokens } from '@i9up/fengshui/src/medir.js';
+import { estimarTokens } from '@alemedeiros/fengshui/src/medir.js';
 
 const VARS = { projeto: 'Loja', stack: 'node', aprovador: 'Ana', delegados: 'executor e crivo', gate: '  - `npm test`' };
 

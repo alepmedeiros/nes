@@ -14,5 +14,5 @@ Regra de ouro (NES-002): o que o repositório não prova, você não inventa. Pe
    proponha e confirme. Repita até 5/5.
 7. Rode `npx @alemedeiros/nes maturidade --sem-perguntas`. Para cada pergunta pendente, pergunte ao humano e registre com
    `--declarar chave="evidência"`. Nunca declare sem a resposta dele.
-8. Confira o contexto fixo com `npx @i9up/fengshui diagnostico` e apresente o resultado: nível, o que mudou e o
+8. Confira o contexto fixo com `npx @alemedeiros/fengshui diagnostico` e apresente o resultado: nível, o que mudou e o
    próximo critério.

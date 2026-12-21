@@ -21,7 +21,7 @@
     "test:cobertura": "node --test --experimental-test-coverage"
   },
   "dependencies": {
-    "@i9up/fengshui": "0.1.0"
+    "@alemedeiros/fengshui": "0.1.0"
   },
   "keywords": [
     "nes",

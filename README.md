@@ -103,10 +103,10 @@ repositório, **◐ declarado** pela equipe (a `nes` pergunta só o que o reposi
 
 ## E o fengshui?
 
-O [`@i9up/fengshui`](https://github.com/i9up/fengshui) é o NES-001 em forma de ferramenta: organiza o contexto que os
+O [`@alemedeiros/fengshui`](https://github.com/alepmedeiros/fengshui) é o NES-001 em forma de ferramenta: organiza o contexto que os
 agentes carregam (a Dieta de Contexto). A `nes` usa o fengshui por dentro: o `init` mede o contexto fixo antes e
 depois. Na prática, **rode só a `nes`**. O fengshui também funciona sozinho, sem a `nes`; num projeto já carregado de
-instruções, vale passar antes pelo `npx @i9up/fengshui diagnostico`.
+instruções, vale passar antes pelo `npx @alemedeiros/fengshui diagnostico`.
 
 ## Caso real
 

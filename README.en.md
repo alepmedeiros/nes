@@ -102,10 +102,10 @@ saves it in `nes.json`) or **✘ missing**. The output ends with the next criter
 
 ## And fengshui?
 
-[`@i9up/fengshui`](https://github.com/i9up/fengshui) is NES-001 as a tool: it organizes the context agents carry (the
+[`@alemedeiros/fengshui`](https://github.com/alepmedeiros/fengshui) is NES-001 as a tool: it organizes the context agents carry (the
 Context Diet). `nes` uses fengshui internally: `init` measures the fixed context before and after. In practice,
 **just run `nes`**. fengshui also works on its own; in a project already loaded with instructions, run
-`npx @i9up/fengshui diagnostico` first.
+`npx @alemedeiros/fengshui diagnostico` first.
 
 ## A real case
 
