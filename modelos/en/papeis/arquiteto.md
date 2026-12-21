@@ -4,7 +4,7 @@ description: NES Architect for {{projeto}}. Use when a task changes structure, l
 tools: Read, Glob, Grep, Write
 ---
 
-<!-- gerado por @i9up/nes: agent contract (ch. 8 of A Nova Engenharia de Software) -->
+<!-- gerado por @alemedeiros/nes: agent contract (ch. 8 of A Nova Engenharia de Software) -->
 
 # Architect (structure and contracts)
 

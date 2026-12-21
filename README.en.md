@@ -1,6 +1,6 @@
 # NES · The New Software Engineering, applied to your repository
 
-[![npm](https://img.shields.io/npm/v/@i9up/nes)](https://www.npmjs.com/package/@i9up/nes) · Node 20+ · MIT · [Português](README.md)
+[![npm](https://img.shields.io/npm/v/@alemedeiros/nes)](https://www.npmjs.com/package/@alemedeiros/nes) · Node 20+ · MIT · [Português](README.md)
 
 Almost everything said about AI in software development is about tools; almost nothing is about **organization**. The
 NES method, from the book *A Nova Engenharia de Software* ("The New Software Engineering", Alessandro Medeiros, NES
@@ -9,17 +9,17 @@ applies the method to your repository. It is language-agnostic: it reads what th
 backlog) and organizes around it.
 
 ```bash
-npx @i9up/nes init        # builds the agent team, with contracts, and puts OpenSpec and Ponytail in the flow
-npx @i9up/nes contract    # checks the 5 sections of each agent's contract
-npx @i9up/nes maturity    # M0–M5 for the project and each area, with the next criterion to meet
-npx @i9up/nes agent       # protocol for an LLM to drive all of this in the project
+npx @alemedeiros/nes init        # builds the agent team, with contracts, and puts OpenSpec and Ponytail in the flow
+npx @alemedeiros/nes contract    # checks the 5 sections of each agent's contract
+npx @alemedeiros/nes maturity    # M0–M5 for the project and each area, with the next criterion to meet
+npx @alemedeiros/nes agent       # protocol for an LLM to drive all of this in the project
 ```
 
 English or Portuguese: the language comes from your system, from `nes.json` or from `--lang en|pt`.
 
 ## With an AI agent
 
-Ask your agent (Claude Code, Codex, Cursor): *"run `npx @i9up/nes agent` and follow the protocol"*. Without an
+Ask your agent (Claude Code, Codex, Cursor): *"run `npx @alemedeiros/nes agent` and follow the protocol"*. Without an
 interactive terminal, `nes` switches to agent mode:
 
 1. The LLM reads the repository and answers what it can prove: what the project does, the stack, the test command
@@ -95,7 +95,7 @@ any contract is incomplete. Headings are recognized in English and Portuguese.
 
 ## `nes maturity` · where we are, honestly
 
-Applies the objective transition criteria of ch. 21, for the project and for each area (`apps/`, `packages/`,
+Applies the objective transition criteria of ch. 16, for the project and for each area (`apps/`, `packages/`,
 `services/`), because parts of a project sit at different levels at the same time. Each criterion shows its source:
 **✔ verified** in the repository, **◐ declared** by the team (`nes` asks only what the repository cannot prove and
 saves it in `nes.json`) or **✘ missing**. The output ends with the next criterion to meet.
@@ -109,9 +109,9 @@ Context Diet). `nes` uses fengshui internally: `init` measures the fixed context
 
 ## A real case
 
-Born at Pontoix (ERP, POS and tax APIs, 9 apps, 33 agents). The first honest measurement came out at **M1**: the
+Born in a real production system (ERP, POS and tax APIs, 9 apps, 33 agents). The first honest measurement came out at **M1**: the
 project already had M3–M4 practices (an OpenSpec backlog, a task dispatcher), but none of the 33 agents had a complete
-contract, and without contracts ch. 21 does not let you past M1. The most common gaps were the autonomy-perimeter and
+contract, and without contracts ch. 16 does not let you past M1. The most common gaps were the autonomy-perimeter and
 evaluation-criteria sections, missing from all 33 agents. That became the first piece of work.
 
 Method from the book *A Nova Engenharia de Software* (NES Collection, Vol. 1), by Alessandro Medeiros. MIT license.

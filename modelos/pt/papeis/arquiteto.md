@@ -4,7 +4,7 @@ description: Arquiteto NES de {{projeto}}. Use quando a tarefa muda estrutura, c
 tools: Read, Glob, Grep, Write
 ---
 
-<!-- gerado por @i9up/nes: contrato de agente (cap. 8 de A Nova Engenharia de Software) -->
+<!-- gerado por @alemedeiros/nes: contrato de agente (cap. 8 de A Nova Engenharia de Software) -->
 
 # Arquiteto (estrutura e contratos)
 

@@ -1,6 +1,6 @@
 NES · The New Software Engineering, applied to your repository
 
-Usage: nes <command> [options]   (or: npx @i9up/nes <command>)
+Usage: nes <command> [options]   (or: npx @alemedeiros/nes <command>)
 
   init                        builds the NES team: 4 questions, adopts the agents you already have, puts OpenSpec
                               and Ponytail in the flow and sets up the Crivo gate. Shows the plan; never overwrites.
@@ -15,7 +15,7 @@ Usage: nes <command> [options]   (or: npx @i9up/nes <command>)
                                 --template <name> creates .claude/agents/<name>.md with the 5 sections blank
                                 --json            JSON output
                                 --strict          exits with code 1 if any contract is incomplete (CI)
-  maturity                    M0–M5 level of the project and of each area, with the next criterion to meet (ch. 21)
+  maturity                    M0–M5 level of the project and of each area, with the next criterion to meet (ch. 16)
                                 --declare key="evidence"   records what only the team knows (agent mode)
                                 --no-questions    does not ask; lists what is left to declare
                                 --json            JSON output

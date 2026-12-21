@@ -1,5 +1,5 @@
 {
-  "name": "@i9up/nes",
+  "name": "@alemedeiros/nes",
   "version": "0.2.0",
   "description": "NES method (A Nova Engenharia de Software) for your repository: agent team with contracts, M0-M5 maturity with objective criteria, OpenSpec/Ponytail in the flow and an agent mode for LLMs. Portuguese and English.",
   "type": "module",
@@ -35,7 +35,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/i9up/nes.git"
+    "url": "git+https://github.com/alepmedeiros/nes.git"
+  },
+  "homepage": "https://github.com/alepmedeiros/nes#readme",
+  "bugs": {
+    "url": "https://github.com/alepmedeiros/nes/issues"
   },
   "license": "MIT"
 }

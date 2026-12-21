@@ -4,7 +4,7 @@ description: Cronista NES de {{projeto}}. Use ao fechar uma entrega aprovada; re
 tools: Read, Glob, Grep, Edit, Write
 ---
 
-<!-- gerado por @i9up/nes: contrato de agente (cap. 8 de A Nova Engenharia de Software) -->
+<!-- gerado por @alemedeiros/nes: contrato de agente (cap. 8 de A Nova Engenharia de Software) -->
 
 # Cronista (Capital Cognitivo e observabilidade)
 

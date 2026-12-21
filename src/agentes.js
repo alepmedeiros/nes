@@ -3,7 +3,9 @@ import path from 'node:path';
 import { frontmatter } from './frontmatter.js';
 import { avaliarContrato } from './contrato.js';
 
-export const MARCA_GERADO = 'gerado por @i9up/nes';
+export const MARCA_GERADO = 'gerado por @alemedeiros/nes';
+// Versões antigas (@i9up/nes) também gravavam esta marca: sem ela, um agente gerado seria tratado como "adotado".
+const MARCAS_ANTIGAS = ['gerado por @i9up/nes'];
 
 /** Agentes do Claude Code em .claude/agents/*.md, já com a avaliação do contrato. */
 export function lerAgentes(raiz) {
@@ -23,7 +25,7 @@ export function avaliarArquivo(arquivo, { raiz = process.cwd() } = {}) {
     nome: dados.name || path.basename(arquivo, '.md'),
     descricao: avaliacao.descricao,
     arquivo: path.relative(raiz, arquivo).split(path.sep).join('/'),
-    gerado: texto.includes(MARCA_GERADO),
+    gerado: [MARCA_GERADO, ...MARCAS_ANTIGAS].some((m) => texto.includes(m)),
     texto,
     avaliacao,
   };

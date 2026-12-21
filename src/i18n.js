@@ -83,7 +83,7 @@ const M = {
     'm.metrica': 'qualidade melhora pelo uso, com métrica',
 
     'cm.pergunta': '{p}\n  (evidência em uma linha; Enter ou "não" para pular) › ',
-    'cm.cabecalho': 'NES · maturidade (cap. 21): ✔ verificado no repositório · ◐ declarado pela equipe · ✘ falta',
+    'cm.cabecalho': 'NES · maturidade (cap. 16): ✔ verificado no repositório · ◐ declarado pela equipe · ✘ falta',
     'cm.nivel': 'Nível do projeto: {n} ({nome})',
     'cm.porArea': 'Por área (agentes com contrato completo que citam a pasta):',
     'cm.agentes': '{n} agente(s)',
@@ -227,7 +227,7 @@ const M = {
     'm.metrica': 'quality improves through use, with a metric',
 
     'cm.pergunta': '{p}\n  (evidence in one line; Enter or "no" to skip) › ',
-    'cm.cabecalho': 'NES · maturity (ch. 21): ✔ verified in the repository · ◐ declared by the team · ✘ missing',
+    'cm.cabecalho': 'NES · maturity (ch. 16): ✔ verified in the repository · ◐ declared by the team · ✘ missing',
     'cm.nivel': 'Project level: {n} ({nome})',
     'cm.porArea': 'By area (agents with a complete contract that mention the folder):',
     'cm.agentes': '{n} agent(s)',

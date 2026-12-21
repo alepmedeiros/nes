@@ -32,7 +32,7 @@ Confira com `nes contrato`.
 Subir de nível exige métrica objetiva, piloto em área de menor risco, critério de rollback definido antes e um
 responsável pela transição.
 
-## Maturidade (cap. 21)
+## Maturidade (cap. 16)
 
 | Nível | Critério mínimo para chegar |
 |---|---|

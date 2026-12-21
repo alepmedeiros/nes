@@ -1,4 +1,4 @@
-// nes maturidade: M0–M5 com honestidade (cap. 21). Pergunta só o que o repositório não prova, e só quando importa.
+// nes maturidade: M0–M5 com honestidade (cap. 16). Pergunta só o que o repositório não prova, e só quando importa.
 // Sem terminal (modo agente), lista essas perguntas com a opção --declarar para a LLM levar ao humano.
 import { lerAgentes } from './agentes.js';
 import { lerConfigNes, gravarConfigNes, ARQUIVO_CONFIG } from './config.js';

@@ -32,7 +32,7 @@ Check with `nes contract`.
 Moving up a level needs an objective metric, a pilot in a lower-risk area, a rollback criterion defined beforehand and
 someone accountable for the transition.
 
-## Maturity (ch. 21)
+## Maturity (ch. 16)
 
 | Level | Minimum criterion to reach it |
 |---|---|

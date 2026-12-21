@@ -1,4 +1,4 @@
-// Maturidade NES (cap. 21): critérios mínimos e verificáveis de cada transição, separando o que o repositório prova
+// Maturidade NES (cap. 16): critérios mínimos e verificáveis de cada transição, separando o que o repositório prova
 // (verificado) do que só a equipe sabe (declarado). Partes do projeto podem estar em níveis diferentes.
 import fs from 'node:fs';
 import path from 'node:path';

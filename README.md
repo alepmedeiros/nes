@@ -1,6 +1,6 @@
 # NES · A Nova Engenharia de Software, aplicada ao repositório
 
-[![npm](https://img.shields.io/npm/v/@i9up/nes)](https://www.npmjs.com/package/@i9up/nes) · Node 20+ · MIT · [English](README.en.md)
+[![npm](https://img.shields.io/npm/v/@alemedeiros/nes)](https://www.npmjs.com/package/@alemedeiros/nes) · Node 20+ · MIT · [English](README.en.md)
 
 Quase todo o discurso sobre IA no desenvolvimento fala de ferramentas; quase nada fala de **organização**. O método
 NES, do livro *A Nova Engenharia de Software* (Alessandro Medeiros, Coleção NES, Vol. 1), organiza pessoas, agentes
@@ -8,10 +8,10 @@ especializados e conhecimento num sistema coordenado. Esta biblioteca aplica o m
 depende de linguagem: lê o que o projeto já tem (stack, agentes, backlog) e se organiza a partir disso.
 
 ```bash
-npx @i9up/nes init          # monta o time de agentes, com contrato, e põe OpenSpec e Ponytail no fluxo
-npx @i9up/nes contrato      # confere as 5 seções do contrato de cada agente
-npx @i9up/nes maturidade    # M0–M5 do projeto e de cada área, com o próximo critério a cumprir
-npx @i9up/nes agente        # protocolo para uma LLM conduzir tudo isso no projeto
+npx @alemedeiros/nes init          # monta o time de agentes, com contrato, e põe OpenSpec e Ponytail no fluxo
+npx @alemedeiros/nes contrato      # confere as 5 seções do contrato de cada agente
+npx @alemedeiros/nes maturidade    # M0–M5 do projeto e de cada área, com o próximo critério a cumprir
+npx @alemedeiros/nes agente        # protocolo para uma LLM conduzir tudo isso no projeto
 ```
 
 Português ou inglês: o idioma vem do sistema, do `nes.json` ou de `--idioma pt|en`. Os comandos também aceitam os
@@ -19,7 +19,7 @@ nomes em inglês (`nes contract`, `nes maturity`, `--apply`).
 
 ## Com um agente de IA
 
-Peça ao seu agente (Claude Code, Codex, Cursor): *"rode `npx @i9up/nes agente` e siga o protocolo"*. Sem terminal
+Peça ao seu agente (Claude Code, Codex, Cursor): *"rode `npx @alemedeiros/nes agente` e siga o protocolo"*. Sem terminal
 interativo, a `nes` entra no modo agente:
 
 1. A LLM lê o repositório e responde o que ele prova: o que o projeto faz, a stack, o comando de teste de cada pasta.
@@ -96,7 +96,7 @@ contrato estiver incompleto.
 
 ## `nes maturidade` · onde estamos, com honestidade
 
-Aplica os critérios objetivos de transição do cap. 21, no projeto e em cada área (`apps/`, `packages/`, `services/`),
+Aplica os critérios objetivos de transição do cap. 16, no projeto e em cada área (`apps/`, `packages/`, `services/`),
 porque partes de um projeto ficam em níveis diferentes ao mesmo tempo. Cada critério diz a origem: **✔ verificado** no
 repositório, **◐ declarado** pela equipe (a `nes` pergunta só o que o repositório não prova e grava em `nes.json`) ou
 **✘ falta**. A saída termina com o próximo critério a cumprir.
@@ -110,9 +110,9 @@ instruções, vale passar antes pelo `npx @i9up/fengshui diagnostico`.
 
 ## Caso real
 
-Nasceu no Pontoix (ERP, PDV e APIs fiscais, 9 apps, 33 agentes). A primeira medição honesta deu **M1**: o projeto já
+Nasceu num sistema real em produção (ERP, PDV e APIs fiscais, 9 apps, 33 agentes). A primeira medição honesta deu **M1**: o projeto já
 tinha práticas de M3–M4 (backlog no OpenSpec, um despachante de tarefas), mas nenhum dos 33 agentes tinha contrato
-completo, e sem contrato o cap. 21 não deixa passar de M1. O que mais faltava eram as seções de perímetro de autonomia e
+completo, e sem contrato o cap. 16 não deixa passar de M1. O que mais faltava eram as seções de perímetro de autonomia e
 de critério de avaliação, presentes em nenhum dos 33 agentes. Esse virou o primeiro trabalho.
 
 Método do livro *A Nova Engenharia de Software* (Coleção NES, Vol. 1), de Alessandro Medeiros. Licença MIT.
